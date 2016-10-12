@@ -1,4 +1,4 @@
-## Orchestrator Back-end
+## Orchestrator
 
 [Available parameters for the configuration of feedback gathering components](https://github.com/supersede-project/monitor_feedback/wiki/Available-Parameters)
 
