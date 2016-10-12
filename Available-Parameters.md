@@ -11,4 +11,4 @@ The following tables list the parameters that are available for the general conf
 
 | Parameter        | Front-end component| Values  | Description |
 | :---------------- |:----------|:-----|:----------|
-| maxLength        | both | 0 or 1 | Maximal number of characters allowed in the text input |
+| maxLength        | both | number [0,n] | Maximal number of characters allowed in the text input |
