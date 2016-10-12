@@ -1,4 +1,4 @@
-The following tables list the parameters that are available for the configuration of the mechanisms as well as the component itself.
+The following tables list the parameters that are available for the general configuration of the components and the configuration of each mechanism.
 
 ## General Configuration
 
