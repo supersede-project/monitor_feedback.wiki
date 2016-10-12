@@ -1,1 +1,1 @@
-Welcome to the monitor_feedback wiki!
+Contains information about the configuration of the feedback gathering and monitoring tools.
