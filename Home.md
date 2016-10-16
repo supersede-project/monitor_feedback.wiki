@@ -1,1 +1,11 @@
-Welcome to the monitor_feedback wiki!
+# Welcome to the monitor_feedback wiki!
+
+This wiki gives an introduction on how to build the components and integrate them in an existing application
+as well as the various functions thereof.
+
+Contents:
+
+1. Setup instructions
+2. Demo
+3. Functionality of the different feedback gathering mechanisms
+4. Available parameters
