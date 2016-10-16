@@ -7,10 +7,10 @@ The following tables list the parameters that are available.
 For each parameter the following information is provided:
 
 1. Name
-2. Front-end component:
-   * * = Supported by the Android as well as the Web client
-   * A = Only supported by the Android client
-   * W = Only supported by the Web client
+2. Front-end component (same annotation also used in other fields):
+   * * = Android as well as the Web client
+   * _(A)_ = Android client specific
+   * _(W)_ = Web client specific
 3. Required: If a parameter is required or not (Y/N)
 4. Values: Values allowed for the parameter
 5. Default value: Default value if the parameter is not provided
@@ -24,6 +24,7 @@ as shown below (where maxLength = 200).
 * Regardless of the representation of boolean values in the database on the orchestrator, in the resulting JSON configuration file which is retrieved from the orchestrator, all boolean values must be in the format '1.0' for 'true' or '0.0' for 'false' as shown below (where mandatory = true).  
     `"key": "mandatory",`  
     `"value": 1.0`
+* Concerning the default values of some parameters, e.g., the default text size, they vary among the various devices running Android. So in cases where there are no unique default values covering all devices, no default value will be provided.
 
 ## General Configuration
 
@@ -71,7 +72,18 @@ as shown below (where maxLength = 200).
 # Text Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
-| maxLength        | * | N | Integer [0,n] | - | Maximal number of characters allowed in the text input |
+| fieldTextAlignment    | * | N | 'center', 'right', 'left'      | 'left' | Text alignment of the input text |
+| fieldFontSize    | * | N | Integer [0,n]<br>Unit:<br>SP _(A)_<br>? _(W)_        | - | Font size of the input text |
+| fieldFontType    | * | N | 'italic', 'bold', 'normal'      | 'normal' | Font type of the input text |
+| hint             | * | N | String        | - | Hint of the text input field |
+| label            | * | N | String        | - | Label of the text input field |
+| mandatory        | * | N | 0 or 1        | 0 | If it is mandatory to fill in some text |
+| mandatoryReminder| * | N | String        | 'Default mandatory reminder text!' _(A)_<br>? _(W)_ | Reminder shown to the user if no text is filled in and it is mandatory |
+| maxLength        | * | N | Integer [0,n] | - | Maximum number of characters allowed in the text input |
+| maxLengthVisible | (A) | N | 0 or 1 | 0 | If the maximum number of allowed characters is visible in the text input field |
+| textareaFontColor| * | N | String<br>[#RRGGBB or #AARRGGBB] | black _(A)_<br> ? _(W)_ | Colour of the input text font |
+| textLengthVisible | (A) | N | 0 or 1 | 1 | If the current characters counter is visible in the text input field |
+| title            | * | N | String        | - | Title of the text input field |
 
 
 
