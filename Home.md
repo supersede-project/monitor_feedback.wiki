@@ -5,7 +5,7 @@ as well as the various functions thereof.
 
 Contents:
 
-1. Setup Instructions
-2. Demo
+1. [[Setup Instructions|Setup-Instructions]]
+2. [[Demo|Demo]]
 3. [[Feedback gathering mechanisms|Feedback-gathering-mechanisms]]
 4. [[Available Parameters|Available-Parameters]]
