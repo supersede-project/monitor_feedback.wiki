@@ -18,7 +18,7 @@ For each parameter the following information is provided:
 
 Remark for the Android client:
 * Regardless of the representation of integer numbers in the database on the orchestrator, in the resulting JSON configuration file which is retrieved from the orchestrator, all integer numbers 'i' must be in the format 'i.0'
-as shown below (where maxLength = 200). 
+as shown below (where maxLength = 200).  
     `"key": "maxLength",`  
     `"value": 200.0`
 * Regardless of the representation of boolean values in the database on the orchestrator, in the resulting JSON configuration file which is retrieved from the orchestrator, all boolean values must be in the format '1.0' for 'true' or '0.0' for 'false' as shown below (where mandatory = true).  
