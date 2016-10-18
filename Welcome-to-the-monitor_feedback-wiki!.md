@@ -4,4 +4,6 @@ Contents:
 
 1. [[Demo|Demo]]
 2. [[Feedback gathering mechanisms|Feedback-gathering-mechanisms]]
-2. [[Available Parameters|Available-Parameters]]
+3. [[Available Parameters|Available-Parameters]]
+4. [Orchestrator class diagram](https://github.com/supersede-project/monitor_feedback/wiki/Class-diagram-Orchestrator)
+5. [Repository class diagram](https://github.com/supersede-project/monitor_feedback/wiki/Class-diagram-Repository)
