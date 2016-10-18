@@ -47,27 +47,32 @@ as shown below (where maxLength = 200).
 # Attachment Mechanism (only for Web)
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
-
+| title            | * | Y | String        | - | Title of the attachment mechanism |
 
 # Audio Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
-
+| title            | * | Y | String        | - | Title of the audio mechanism |
 
 # Category Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
-
+| title            | * | Y | String        | - | Title of the category mechanism |
+| multiple            | * | Y | 0 or 1        | - | Single choice or multiple choice |
+| options            | * | Y | Array of parameters | - | Choices |
+| ownAllowed            | * | Y | 0 or 1        | - | Whether or not to display a "other:" option |
 
 # Rating Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
-
+| defaultRating            | * | Y | Number        | - | Predefined rating |
+| maxRating            | * | Y | Number        | - | Maximally possible rating |
+| title            | * | Y | String        | - | Title of the rating mechanism |
 
 # Screenshot Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
-
+| title             | * | N | String        | - | Title of the screenshot mechanism |
 
 # Text Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
@@ -77,6 +82,7 @@ as shown below (where maxLength = 200).
 | fieldFontType    | * | N | 'italic', 'bold', 'normal'      | 'normal' | Font type of the input text |
 | hint             | * | N | String        | - | Hint of the text input field |
 | label            | * | N | String        | - | Label of the text input field |
+| labelPositioning | (W) | N | 'left', 'right' | left | Position of the label |
 | mandatory        | * | N | 0 or 1        | 0 | If it is mandatory to fill in some text |
 | mandatoryReminder| * | N | String        | 'Default mandatory reminder text!' _(A)_<br>? _(W)_ | Reminder shown to the user if no text is filled in and it is mandatory |
 | maxLength        | * | N | Integer [0,n] | - | Maximum number of characters allowed in the text input |
