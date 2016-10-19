@@ -35,11 +35,13 @@ as shown below (where maxLength = 200).
 # PUSH configuration
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
-| previewActive    | W | ? | 0 or 1 | ? | Whether or not to present a preview of the feedback to the end-user |
+| previewActive    | _(W)_ | ? | 0 or 1 | ? | Whether or not to present a preview of the feedback to the end-user |
 
 # PULL configuration
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
+| likelihood            | _(A)_<br>? _(W)_ | N | Float [0,1]        | -1.0 _(A)_<br>? _(W)_ | Likelihood of a pull configuration to be chosen when a pull configuration is triggered randomly (triggerRandomPullFeedback)  |
+| showIntermediateDialog            | _(A)_<br>? _(W)_ | N | 0 or 1        | 1 _(A)_<br>? _(W)_ | Show the user a pop up dialog if a pull feedback is triggered  |
 
 
 ## Mechanism configuration
@@ -47,20 +49,23 @@ as shown below (where maxLength = 200).
 # Attachment Mechanism (only for Web)
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
-| title            | * | Y | String        | - | Title of the attachment mechanism |
+| title            | _(W)_ | Y | String        | - | Title of the attachment mechanism |
 
 # Audio Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
+| maxTime            | * | N | Integer [1,n]   | 10 _(A)_<br>? _(W)_ | Maximum recording time  |
 | title            | * | Y | String        | - | Title of the audio mechanism |
 
 # Category Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
-| title            | * | Y | String        | - | Title of the category mechanism |
-| multiple            | * | Y | 0 or 1        | - | Single choice or multiple choice |
+| mandatory            | _(A)_<br>? _(W)_ | N | 0 or 1        | 0 | If it is mandatory to select at least one category |
+| mandatoryReminder| _(A)_<br>? _(W)_ | Y | String        | - | Reminder shown to the user if no category is selected and it is mandatory |
+| multiple            | * | N _(A)_<br>Y _(W)_ | 0 or 1        | 0 _(A)_<br>- _(W)_  | Single choice or multiple choice |
 | options            | * | Y | Array of parameters | - | Choices |
-| ownAllowed            | * | Y | 0 or 1        | - | Whether or not to display a "other:" option |
+| ownAllowed            | * | Y | 0 or 1        | - | Whether or not to display an 'other' option |
+| title            | * | Y | String        | - | Title of the category mechanism |
 
 # Rating Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
@@ -82,13 +87,13 @@ as shown below (where maxLength = 200).
 | fieldFontType    | * | N | 'italic', 'bold', 'normal'      | 'normal' | Font type of the input text |
 | hint             | * | N | String        | - | Hint of the text input field |
 | label            | * | N | String        | - | Label of the text input field |
-| labelPositioning | (W) | N | 'left', 'right' | left | Position of the label |
+| labelPositioning | _(W)_ | N | 'left', 'right' | left | Position of the label |
 | mandatory        | * | N | 0 or 1        | 0 | If it is mandatory to fill in some text |
 | mandatoryReminder| * | N | String        | 'Default mandatory reminder text!' _(A)_<br>? _(W)_ | Reminder shown to the user if no text is filled in and it is mandatory |
 | maxLength        | * | N | Integer [0,n] | - | Maximum number of characters allowed in the text input |
-| maxLengthVisible | (A) | N | 0 or 1 | 0 | If the maximum number of allowed characters is visible in the text input field |
+| maxLengthVisible | _(A)_ | N | 0 or 1 | 0 | If the maximum number of allowed characters is visible in the text input field |
 | textareaFontColor| * | N | String<br>[#RRGGBB or #AARRGGBB] | black _(A)_<br> ? _(W)_ | Colour of the input text font |
-| textLengthVisible | (A) | N | 0 or 1 | 1 | If the current characters counter is visible in the text input field |
+| textLengthVisible | _(A)_ | N | 0 or 1 | 1 | If the current characters counter is visible in the text input field |
 | title            | * | N | String        | - | Title of the text input field |
 
 
