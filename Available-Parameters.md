@@ -49,12 +49,12 @@ as shown below (where maxLength = 200).
 # Attachment Mechanism (only for Web)
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
-| title            | _(W)_ | Y | String        | - | Title of the attachment mechanism |
+| title            | * | Y | String        | - | Title of the attachment mechanism |
 
 # Audio Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
-| maxTime            | * | N | Integer [1,n]   | 10 _(A)_<br>? _(W)_ | Maximum recording time  |
+| maxTime            | * | N | Integer [1,n]   | 10 _(A)_<br>? _(W)_ | Maximal possible recording time  |
 | title            | * | Y | String        | - | Title of the audio mechanism |
 
 # Category Mechanism
@@ -70,13 +70,14 @@ as shown below (where maxLength = 200).
 # Rating Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
-| defaultRating            | * | Y | Number        | - | Predefined rating |
-| maxRating            | * | Y | Number        | - | Maximally possible rating |
+| defaultRating            | * | Y | Integer [0,maxRating]        | - | Predefined rating |
+| maxRating            | * | Y | Integer [1,n]        | - | Maximal possible rating |
 | title            | * | Y | String        | - | Title of the rating mechanism |
 
 # Screenshot Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
+| maxTextAnnotation | _(A)_<br>? _(W)_ | N _(A)_<br>? _(W)_ | Integer [0,n] | 0 | Maximal number of text annotations |
 | title             | * | N | String        | - | Title of the screenshot mechanism |
 
 # Text Mechanism
