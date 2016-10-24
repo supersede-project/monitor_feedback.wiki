@@ -40,8 +40,8 @@ as shown below (where maxLength = 200).
 # PULL configuration
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
-| likelihood            | _(A)_<br>? _(W)_ | N | Float [0,1]        | -1.0 _(A)_<br>? _(W)_ | Likelihood of a pull configuration to be chosen when a pull configuration is triggered randomly (triggerRandomPullFeedback)  |
-| showIntermediateDialog            | _(A)_<br>? _(W)_ | N | 0 or 1        | 1 _(A)_<br>? _(W)_ | Show the user a pop up dialog if a pull feedback is triggered  |
+| likelihood            | * | N | Float [0,1]        | -1.0 _(A)_<br>? _(W)_ | Likelihood of a pull configuration to be chosen when a pull configuration is triggered randomly (triggerRandomPullFeedback)  |
+| showIntermediateDialog            | * | N | 0 or 1        | 1 _(A)_<br>? _(W)_ | Show the user a pop up dialog if a pull feedback is triggered  |
 
 
 ## Mechanism configuration
