@@ -67,20 +67,20 @@ as shown below (where maxLength = 200).
 | ownAllowed            | * | Y | 0 or 1        | - | Whether or not to display an 'other' option |
 | title            | * | Y | String        | - | Title of the category mechanism |
 
-# Rating Mechanism
+### Rating Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 | defaultRating            | * | Y | Integer [0,maxRating]        | - | Predefined rating |
 | maxRating            | * | Y | Integer [1,n]        | - | Maximal possible rating |
 | title            | * | Y | String        | - | Title of the rating mechanism |
 
-# Screenshot Mechanism
+### Screenshot Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 | maxTextAnnotation | _(A)_ | N _(A)_ | Integer [0,n] | 0 | Maximal number of text annotations |
 | title             | * | N | String        | - | Title of the screenshot mechanism |
 
-# Text Mechanism
+### Text Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 | fieldTextAlignment    | * | N | 'center', 'right', 'left'      | 'left' | Text alignment of the input text |
