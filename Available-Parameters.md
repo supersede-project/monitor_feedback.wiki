@@ -28,16 +28,16 @@ as shown below (where maxLength = 200).
 
 ## General Configuration
 
-# Application configuration
+### Application configuration
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 
-# PUSH configuration
+### PUSH configuration
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 | previewActive    | _(W)_ | ? | 0 or 1 | ? | Whether or not to present a preview of the feedback to the end-user |
 
-# PULL configuration
+### PULL configuration
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 | likelihood            | * | N | Float [0,1]        | -1.0 _(A)_<br>? _(W)_ | Likelihood of a pull configuration to be chosen when a pull configuration is triggered randomly (triggerRandomPullFeedback)  |
@@ -46,23 +46,23 @@ as shown below (where maxLength = 200).
 
 ## Mechanism configuration
 
-# Attachment Mechanism (only for Web)
+### Attachment Mechanism (only for Web)
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
-| title            | * | Y | String        | - | Title of the attachment mechanism |
+| title            | _(W)_ | Y | String        | - | Title of the attachment mechanism |
 
-# Audio Mechanism
+### Audio Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
-| maxTime            | * | N | Integer [1,n]   | 10 _(A)_<br>? _(W)_ | Maximal possible recording time  |
+| maxTime            | _(A)_ | N | Integer [1,n]   | 10 | Maximal possible recording time  |
 | title            | * | Y | String        | - | Title of the audio mechanism |
 
-# Category Mechanism
+### Category Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
-| mandatory            | _(A)_<br>? _(W)_ | N | 0 or 1        | 0 | If it is mandatory to select at least one category |
-| mandatoryReminder| _(A)_<br>? _(W)_ | Y | String        | - | Reminder shown to the user if no category is selected and it is mandatory |
-| multiple            | * | N _(A)_<br>Y _(W)_ | 0 or 1        | 0 _(A)_<br>- _(W)_  | Single choice or multiple choice |
+| mandatory            | * | N | 0 or 1        | 0 | If it is mandatory to select at least one category |
+| mandatoryReminder| * | Y | String        | - | Reminder shown to the user if no category is selected and it is mandatory |
+| multiple            | * | * | 0 or 1        | 0 | Single choice or multiple choice |
 | options            | * | Y | Array of parameters | - | Choices |
 | ownAllowed            | * | Y | 0 or 1        | - | Whether or not to display an 'other' option |
 | title            | * | Y | String        | - | Title of the category mechanism |
@@ -77,14 +77,14 @@ as shown below (where maxLength = 200).
 # Screenshot Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
-| maxTextAnnotation | _(A)_<br>? _(W)_ | N _(A)_<br>? _(W)_ | Integer [0,n] | 0 | Maximal number of text annotations |
+| maxTextAnnotation | _(A)_ | N _(A)_ | Integer [0,n] | 0 | Maximal number of text annotations |
 | title             | * | N | String        | - | Title of the screenshot mechanism |
 
 # Text Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 | fieldTextAlignment    | * | N | 'center', 'right', 'left'      | 'left' | Text alignment of the input text |
-| fieldFontSize    | * | N | Integer [0,n]<br>Unit:<br>SP _(A)_<br>? _(W)_        | - | Font size of the input text |
+| fieldFontSize    | * | N | Integer [0,n]<br>Unit:<br>SP _(A)_<br>px _(W)_        | - | Font size of the input text |
 | fieldFontType    | * | N | 'italic', 'bold', 'normal'      | 'normal' | Font type of the input text |
 | hint             | * | N | String        | - | Hint of the text input field |
 | label            | * | N | String        | - | Label of the text input field |
