@@ -87,9 +87,12 @@ as shown below (where maxLength = 200).
 | borderColor | _(W)_ | N | hex value |  | Border color of the text input |
 | borderWidth | _(W)_ | N | Integer [1,n] | | Border width of the text input |
 | clearInput | _(W)_ | N | 0 or 1 | 0 | Whether to display a button to clear the input field |
-| fieldTextAlignment    | * | N | 'center', 'right', 'left'      | 'left' | Text alignment of the input text |
+| fieldBackgroundColor    | _(W)_ | N | hex value     | - | Background color of the text input field |
 | fieldFontSize    | * | N | Integer [0,n]<br>Unit:<br>SP _(A)_<br>px _(W)_        | - | Font size of the input text |
 | fieldFontType    | * | N | 'italic', 'bold', 'normal'      | 'normal' | Font type of the input text |
+| fieldHeight | _(W)_ | N | Integer [1,n] | | Height of the text input field | 
+| fieldTextAlignment    | * | N | 'center', 'right', 'left'      | 'left' | Text alignment of the input text |
+| fieldWidth | _(W)_ | N | Integer [1,n] | | Width of the text input field |
 | hint             | * | N | String        | - | Hint of the text input field |
 | label            | * | N | String        | - | Label of the text input field |
 | labelColor       | _(W)_ | N | String        | #000000 | Color of the label |
@@ -98,10 +101,12 @@ as shown below (where maxLength = 200).
 | mandatory        | * | N | 0 or 1        | 0 | If it is mandatory to fill in some text |
 | mandatoryReminder| * | N | String        | 'Default mandatory reminder text!' _(A)_<br>? _(W)_ | Reminder shown to the user if no text is filled in and it is mandatory |
 | maxLength        | * | N | Integer [0,n] | - | Maximum number of characters allowed in the text input |
-| maxLengthVisible | _(A)_ | N | 0 or 1 | 0 | If the maximum number of allowed characters is visible in the text input field |
+| maxLengthVisible | * | N | 0 or 1 | 0 | If the maximum number of allowed characters is visible in the text input field |
 | textareaFontColor| * | N | String<br>[#RRGGBB or #AARRGGBB] | black _(A)_<br> black _(W)_ | Colour of the input text font |
 | textLengthVisible | _(A)_ | N | 0 or 1 | 1 | If the current characters counter is visible in the text input field |
 | title            | * | N | String        | - | Title of the text input field |
+| validationOnSkip | _(W)_ | N | 0 or 1 | Whether to validate the field when exiting/skipping the field or when proceeding to the next step |
+
 
 
 
