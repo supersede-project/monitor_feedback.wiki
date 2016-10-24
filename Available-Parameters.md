@@ -32,7 +32,7 @@ as shown below (where maxLength = 200).
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 | mainColor    | _(W)_ | N | hex value | - | Main color of the feedback dialog | 
-| mandatorySign | _(W)_ | N | String | e.g. '', '*' | '' | Sign to denote mandatory fields/inputs | 
+| mandatorySign | _(W)_ | N | String e.g. '', '*' | '' | Sign to denote mandatory fields/inputs | 
 | reviewActive    | _(W)_ | N | 0 or 1 | 1 | Whether or not to present a preview of the feedback to the end-user |
 | reviewFontFamily    | _(W)_ | N | String | - | Font family of the review text |
 | reviewFontType    | _(W)_ | N | 'italic', 'bold', 'normal' | 'normal' | Font type of the review text |
