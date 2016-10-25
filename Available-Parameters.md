@@ -7,13 +7,13 @@ The following tables list the parameters that are available.
 For each parameter the following information is provided:
 
 1. Name
-2. Front-end component (same annotation also used in other fields):
+2. Cmp: Front-end component (same annotation also used in other fields):
    * * = Android as well as the Web client
    * _(A)_ = Android client specific
    * _(W)_ = Web client specific
-3. Required: If a parameter is required or not (Y/N)
+3. Req. (Required): If a parameter is required or not (Y/N)
 4. Values: Values allowed for the parameter
-5. Default value: Default value if the parameter is not provided
+5. Default: Default value if the parameter is not provided
 6. Description
 
 Remark for the Android client:
@@ -29,7 +29,7 @@ as shown below (where maxLength = 200).
 ## General Configuration
 
 ### Application configuration
-| Name        | Front-end component| Required | Values | Default value | Description |
+| Name        | Cmp| Req. | Values | Default | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 | discardAsButton | _(W)_ | N | 0 or 1 | 0 | Whether to display the discard action as a button or link |
 | mainColor    | _(W)_ | N | hex value | - | Main color of the feedback dialog | 
