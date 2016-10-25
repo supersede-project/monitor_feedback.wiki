@@ -1,7 +1,7 @@
 The following tables list the parameters that are available.
 
 1. General configuration parameters on the application level
-2. General configuration parameters for PUSH and PULL configurations (maybe merge in case of much overlap?)
+2. General configuration parameters PULL configurations
 3. Configuration parameters for a single feedback mechanism
 
 For each parameter the following information is provided:
