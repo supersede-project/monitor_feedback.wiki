@@ -41,7 +41,7 @@ as shown below (where maxLength = 200).
 | submissionPageMessage | _(W)_ | N | String | - | Message to show above the submission button to e.g. indicate who receives the feedback |
 
 ### PULL configuration
-| Name        | Front-end component| Required | Values | Default value | Description |
+| Name        | Cmp| Req. | Values | Default | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 | likelihood            | * | N | Float [0,1]        | -1.0 _(A)_<br>? _(W)_ | Likelihood of a pull configuration to be chosen when a pull configuration is triggered randomly (triggerRandomPullFeedback)  |
 | showIntermediateDialog            | * | N | 0 or 1        | 1 _(A)_<br>? _(W)_ | Show the user a pop up dialog if a pull feedback is triggered  |
@@ -50,18 +50,18 @@ as shown below (where maxLength = 200).
 ## Mechanism configuration
 
 ### Attachment Mechanism (only for Web)
-| Name        | Front-end component| Required | Values | Default value | Description |
+| Name        | Cmp| Req. | Values | Default | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 | title            | _(W)_ | Y | String        | - | Title of the attachment mechanism |
 
 ### Audio Mechanism
-| Name        | Front-end component| Required | Values | Default value | Description |
+| Name        | Cmp| Req. | Values | Default | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 | maxTime            | _(A)_ | N | Integer [1,n]   | 10 | Maximal possible recording time  |
 | title            | * | Y | String        | - | Title of the audio mechanism |
 
 ### Category Mechanism
-| Name        | Front-end component| Required | Values | Default value | Description |
+| Name        | Cmp| Req. | Values | Default | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 | mandatory            | * | N | 0 or 1        | 0 | If it is mandatory to select at least one category |
 | mandatoryReminder| * | Y | String        | - | Reminder shown to the user if no category is selected and it is mandatory |
@@ -71,14 +71,14 @@ as shown below (where maxLength = 200).
 | title            | * | Y | String        | - | Title of the category mechanism |
 
 ### Rating Mechanism
-| Name        | Front-end component| Required | Values | Default value | Description |
+| Name        | Cmp| Req. | Values | Default | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 | defaultRating            | * | Y | Integer [0,maxRating]        | - | Predefined rating |
 | maxRating            | * | Y | Integer [1,n]        | - | Maximal possible rating |
 | title            | * | Y | String        | - | Title of the rating mechanism |
 
 ### Screenshot Mechanism
-| Name        | Front-end component| Required | Values | Default value | Description |
+| Name        | Cmp| Req. | Values | Default | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 | annotationExplanation | _(W)_ | N | String | - | Explanation for the annotations |
 | arrowMouseover | _(W)_ | N | String | - | Mouseover for the arrow annotation |
@@ -95,7 +95,7 @@ as shown below (where maxLength = 200).
 | thumbDownMouseover | _(W)_ | N | String | - | Mouseover for the thumb down annotation |
 
 ### Text Mechanism
-| Name        | Front-end component| Required | Values | Default value | Description |
+| Name        | Cmp| Req. | Values | Default | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 | borderColor | _(W)_ | N | hex value |  | Border color of the text input |
 | borderWidth | _(W)_ | N | Integer [1,n] | | Border width of the text input |
