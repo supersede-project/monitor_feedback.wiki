@@ -31,6 +31,7 @@ as shown below (where maxLength = 200).
 ### Application configuration
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
+| discardAsButton | _(W)_ | N | 0 or 1 | 0 | Whether to display the discard action as a button or link |
 | mainColor    | _(W)_ | N | hex value | - | Main color of the feedback dialog | 
 | mandatoryLabelStyle | _(W)_ | N | String | 'italic', 'bold', 'normal' | 'normal' | Label style for mandatory mechanisms |
 | mandatorySign | _(W)_ | N | String e.g. '', '*' | '' | Sign to denote mandatory fields/inputs | 
