@@ -39,10 +39,6 @@ as shown below (where maxLength = 200).
 | reviewFontType    | _(W)_ | N | 'italic', 'bold', 'normal' | 'normal' | Font type of the review text |
 
 
-### PUSH configuration
-| Name        | Front-end component| Required | Values | Default value | Description |
-| :---------------- |:----------|:-----|:----------|:----------|:----------|
-
 ### PULL configuration
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
