@@ -80,8 +80,19 @@ as shown below (where maxLength = 200).
 ### Screenshot Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
+| annotationExplanation | _(W)_ | N | String | - | Explanation for the annotations |
+| arrowMouseover | _(W)_ | N | String | - | Mouseover for the arrow annotation |
+| circleMouseover | _(W)_ | N | String | - | Mouseover for the circle annotation |
+| filledRectMouseover | _(W)_ | N | String | - | Mouseover for the filled rectangle annotation |
+| freehandMouseover | _(W)_ | N | String | - | Mouseover for the freehand drawing |
 | maxTextAnnotation | _(A)_ | N _(A)_ | Integer [0,n] | 0 | Maximal number of text annotations |
 | title             | * | N | String        | - | Title of the screenshot mechanism |
+| rectMouseover | _(W)_ | N | String | - | Mouseover for the rectangle annotation |
+| sentimentSatisfiedMouseover | _(W)_ | N | String | - | Mouseover for the positive smiley annotation |
+| sentimentDissatisfiedMouseover | _(W)_ | N | String | - | Mouseover for the negative smiley annotation |
+| textMouseover | _(W)_ | N | String | - | Mouseover for the text annotation |
+| thumbUpMouseover | _(W)_ | N | String | - | Mouseover for the thumb up annotation |
+| thumbDownMouseover | _(W)_ | N | String | - | Mouseover for the thumb down annotation |
 
 ### Text Mechanism
 | Name        | Front-end component| Required | Values | Default value | Description |
