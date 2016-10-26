@@ -11,12 +11,14 @@ Provides a simple text input field to the user. It is styled according to the Go
 The text input field provides a hint as well as a floating label after the user entered some text. It is also
 possible to restrict the maximum amount of allowed characters. If the character count is visible or not can be
 configured too. For further configuration options, see the [[text mechanism parameters|Available-Parameters#text-mechanism]]
+
 <kbd>
 <img src="https://github.com/supersede-project/monitor_feedback/wiki/images/androidTextMechanism.jpg" width="500" />
 </kbd>
 
 ### Rating Mechanism
 Enables the user to rate something regarding the application. A default as well as a maximum rating need to be configured.
+
 <kbd>
 <img src="https://github.com/supersede-project/monitor_feedback/wiki/images/androidRatingMechanism.jpg" width="500">
 </kbd>
