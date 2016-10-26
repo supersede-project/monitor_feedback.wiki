@@ -39,6 +39,7 @@ as shown below (where maxLength = 200).
 | reviewActive    | _(W)_ | N | 0 or 1 | 1 | Whether or not to present a preview of the feedback to the end-user |
 | reviewFontFamily    | _(W)_ | N | String | - | Font family of the review text |
 | reviewFontType    | _(W)_ | N | 'italic', 'bold', 'normal' | 'normal' | Font type of the review text |
+| closeDialogOnSuccess | _(W)_ | N | 0 or 1 | 0 | Whether to close the dialog on successful feedback submission and show a separate success message |
 | submissionPageMessage | _(W)_ | N | String | - | Message to show above the submission button to e.g. indicate who receives the feedback |
 
 ### PULL configuration
