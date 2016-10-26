@@ -38,6 +38,10 @@ the image. Following options are available to edit the image:
 9. Choose between Stroke/Fill for drawing
 10. Choose between color only and black only mode for drawing
 
+<kbd>
+<img src="https://github.com/supersede-project/monitor_feedback/wiki/images/androidScreenshotMechanismFunctions.jpg" width="500" />
+</kbd>
+
 
 
 ### Attachment Mechanism
