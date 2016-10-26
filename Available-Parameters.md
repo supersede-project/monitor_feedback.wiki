@@ -35,6 +35,7 @@ as shown below (where maxLength = 200).
 | mainColor    | _(W)_ | N | hex value | - | Main color of the feedback dialog | 
 | mandatoryLabelStyle | _(W)_ | N | String | 'italic', 'bold', 'normal' | 'normal' | Label style for mandatory mechanisms |
 | mandatorySign | _(W)_ | N | String e.g. '', '*' | '' | Sign to denote mandatory fields/inputs | 
+| labelPositioning | _(W)_ | N | 'left', 'top' | 'left' | Position of the mechanism's label/title |
 | reviewActive    | _(W)_ | N | 0 or 1 | 1 | Whether or not to present a preview of the feedback to the end-user |
 | reviewFontFamily    | _(W)_ | N | String | - | Font family of the review text |
 | reviewFontType    | _(W)_ | N | 'italic', 'bold', 'normal' | 'normal' | Font type of the review text |
