@@ -86,6 +86,7 @@ as shown below (where maxLength = 200).
 | circleMouseover | _(W)_ | N | String | - | Mouseover for the circle annotation |
 | filledRectMouseover | _(W)_ | N | String | - | Mouseover for the filled rectangle annotation |
 | freehandMouseover | _(W)_ | N | String | - | Mouseover for the freehand drawing |
+| manipulationOnObject | _(W)_ | N | 0 or 1 | 1 | Whether objects dragged on the screenshot can directly get modified on the screenshot itself with regard to color change and deletion |
 | maxTextAnnotation | _(A)_ | N _(A)_ | Integer [0,n] | 0 | Maximal number of text annotations |
 | title             | * | N | String        | - | Title of the screenshot mechanism |
 | rectMouseover | _(W)_ | N | String | - | Mouseover for the rectangle annotation |
