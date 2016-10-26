@@ -26,6 +26,7 @@ Enables the user to rate something regarding the application. A default as well 
 ### Screenshot Mechanism
 In case of a PUSH feedback, the application automatically takes a screenshot of the current screen. It then provides various options to annotate the screenshot. The user is able to remove the screenshot, choose another image or edit
 the image. Following options are available to edit the image:
+
 1. Free-hand drawing
 2. Various figures such as straight lines, arrows, rectangles and circles
 3. Put sticker annotations on the image
