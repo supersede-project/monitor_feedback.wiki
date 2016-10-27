@@ -55,7 +55,10 @@ Text annotations:
 </kbd>
 
 ### Audio Mechanism 
-The user can record an audio with his feedback. Is is then possible to replay the recorded audio before sending to the server. 
+The user can also give feedback by recording an audio message. Once the audio message is recorded, the user can
+replay it or record a new one. The slider enables the user to jump to a certain position in the recorded audio.
+
+
 
 ### Category Mechanism
 It allows to present a choice to the user. It can either be multiple or single choice. The user is also allowed to add own categories.
