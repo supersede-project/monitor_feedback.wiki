@@ -70,13 +70,16 @@ is allowed for the user to create an own category. The possible choice options n
 Single choice without own categories allowed:
 
 <kbd>
-<img src="https://github.com/supersede-project/monitor_feedback/wiki/images/androidAudioMechanism.jpg" width="500" />
+<img src="https://github.com/supersede-project/monitor_feedback/wiki/images/androidCategoryMechanismSingleChoice.jpg" width="500" />
 </kbd>
 
 Multiple choice with own categories allowed:
 
 <kbd>
-<img src="https://github.com/supersede-project/monitor_feedback/wiki/images/androidAudioMechanism.jpg" width="500" />
+<img src="https://github.com/supersede-project/monitor_feedback/wiki/images/androidCategoryMechanismMultipleChoice01.jpg" width="250" />
+</kbd>
+<kbd>
+<img src="https://github.com/supersede-project/monitor_feedback/wiki/images/androidCategoryMechanismMultipleChoice02.jpg" width="500" />
 </kbd>
 
 ## Web client
