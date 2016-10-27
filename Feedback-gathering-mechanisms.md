@@ -58,6 +58,9 @@ Text annotations:
 The user can also give feedback by recording an audio message. Once the audio message is recorded, the user can
 replay it or record a new one. The slider enables the user to jump to a certain position in the recorded audio.
 
+<kbd>
+<img src="https://github.com/supersede-project/monitor_feedback/wiki/images/androidAUdioMechanism.jpg" width="250" />
+</kbd>
 
 
 ### Category Mechanism
