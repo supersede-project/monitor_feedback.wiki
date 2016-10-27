@@ -64,14 +64,20 @@ The title of the audio mechanism as well as the maximum maximal possible recordi
 </kbd>
 
 ### Category Mechanism
-It allows to present a choice to the user. It can either be multiple or single choice. The user is also allowed to add own categories.
+It allows to present a choice to the user. It can either be multiple or single choice. The user is also allowed to add own categories. The type of choice, i.e., single or multiple choice, is configurable as well as the the fact if it
+is allowed for the user to create an own category. The possible choice options need to be configured. For further configuration options, see the [[audio mechanism parameters|Available-Parameters#audio-mechanism]]
 
+Single choice without own categories allowed:
 
+<kbd>
+<img src="https://github.com/supersede-project/monitor_feedback/wiki/images/androidAudioMechanism.jpg" width="500" />
+</kbd>
 
+Multiple choice with own categories allowed:
 
-
-
-
+<kbd>
+<img src="https://github.com/supersede-project/monitor_feedback/wiki/images/androidAudioMechanism.jpg" width="500" />
+</kbd>
 
 ## Web client
 
