@@ -39,13 +39,20 @@ the image. Following options are available to edit the image:
 10. Choose between color only and black only mode for drawing
 
 <kbd>
-<img src="https://github.com/supersede-project/monitor_feedback/wiki/images/androidScreenshotMechanismFunctions.jpg" width="500" />
+<img src="https://github.com/supersede-project/monitor_feedback/wiki/images/androidScreenshotMechanismFunctions.jpg" width="250" />
 </kbd>
 
+Sticker annotations:
 
+<kbd>
+<img src="https://github.com/supersede-project/monitor_feedback/wiki/images/androidScreenshotMechanismStickerAnnotations.jpg" width="500" />
+</kbd>
 
-### Attachment Mechanism
-Allows the user to attach files to the feedback.
+Text annotations:
+
+<kbd>
+<img src="https://github.com/supersede-project/monitor_feedback/wiki/images/androidScreenshotMechanismTextAnnotations.jpg" width="500" />
+</kbd>
 
 ### Audio Mechanism 
 The user can record an audio with his feedback. Is is then possible to replay the recorded audio before sending to the server. 
