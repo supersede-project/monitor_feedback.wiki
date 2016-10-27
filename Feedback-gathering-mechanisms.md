@@ -25,7 +25,7 @@ Enables the user to rate something regarding the application. A default as well 
 
 ### Screenshot Mechanism
 In case of a PUSH feedback, the application automatically takes a screenshot of the current screen. It then provides various options to annotate the screenshot. The user is able to remove the screenshot, choose another image or edit
-the image. Following options are available to edit the image:
+the image. The title of the screenshot mechanism as well as the maximum number of text annotations can be configured. Following options are available to edit the image:
 
 1. Free-hand drawing
 2. Various figures such as straight lines, arrows, rectangles and circles
@@ -57,11 +57,11 @@ Text annotations:
 ### Audio Mechanism 
 The user can also give feedback by recording an audio message. Once the audio message is recorded, the user can
 replay it or record a new one. The slider enables the user to jump to a certain position in the recorded audio.
+The title of the audio mechanism as well as the maximum maximal possible recording time can be configured.
 
 <kbd>
-<img src="https://github.com/supersede-project/monitor_feedback/wiki/images/androidAUdioMechanism.jpg" width="250" />
+<img src="https://github.com/supersede-project/monitor_feedback/wiki/images/androidAudioMechanism.jpg" width="250" />
 </kbd>
-
 
 ### Category Mechanism
 It allows to present a choice to the user. It can either be multiple or single choice. The user is also allowed to add own categories.
