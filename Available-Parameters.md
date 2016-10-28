@@ -49,7 +49,7 @@ as shown below (where maxLength = 200).
 | actionElement | _(W)_ | N | '#element', '.element', etc. | - | Subparameter of userAction that sets the element selector for the action |
 | likelihood            | * | N | Float [0,1]        | -1.0 _(A)_<br>? _(W)_ | Likelihood of a pull configuration to be chosen when a pull configuration is triggered randomly (triggerRandomPullFeedback)  |
 | showIntermediateDialog            | * | N | 0 or 1        | 1 _(A)_<br>? _(W)_ | Show the user a pop up dialog if a pull feedback is triggered  |
-| userAction | _(W)_ | N | 0 or 1 | 1 | Allows to define actions after which the pull feedback mechanisms should get shown |
+| userAction | _(W)_ | N |  | 1 | Allows to define actions after which the pull feedback mechanisms should get shown |
 
 
 ## Mechanism configuration
