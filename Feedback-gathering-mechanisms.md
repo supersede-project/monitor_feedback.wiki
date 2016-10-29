@@ -98,6 +98,9 @@ Allows the user to attach files to the feedback.
 
 ### Audio Mechanism 
 The user can record an audio with his feedback. Is is then possible to replay the recorded audio before sending to the server. 
+This mechanism is in most browsers only usable on secure hosts (You might get a message like this one: getUserMedia() no longer works on insecure origins. To use this feature, you should consider switching your application to a secure origin, such as HTTPS. See https://goo.gl/rStTGz for more details.)
+
+
 
 ### Category Mechanism
 It allows to present a choice to the user. It can either be multiple or single choice. The user is also allowed to add own categories.
