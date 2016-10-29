@@ -126,7 +126,6 @@ as shown below (where maxLength = 200).
 | textareaFontColor| * | N | String<br>[#RRGGBB or #AARRGGBB] | black _(A)_<br> black _(W)_ | Colour of the input text font |
 | textLengthVisible | _(A)_ | N | 0 or 1 | 1 | If the current characters counter is visible in the text input field |
 | title            | * | N | String        | - | Title of the text input field |
-| validationOnSkip | _(W)_ | N | 0 or 1 | 0 | Whether to validate the field when exiting/skipping the field or when proceeding to the next step |
 
 
 
