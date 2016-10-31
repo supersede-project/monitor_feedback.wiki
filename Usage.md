@@ -190,4 +190,3 @@ _feedbacklibrary/src/main/res/values/strings.xml_
     <string name="crop_image_menu_crop">@string/supersede_feedbacklibrary_crop_string</string>
 ```
 
-## Web client
