@@ -65,6 +65,11 @@ Additionally, it is possible to trigger a random PULL feedback out of all availa
 Utils.triggerSpecificPullFeedback(baseURL, Activity.this, applicationId, language);
 ```
 
+### Error handling
+The Android library takes care of the error handling concerning the sending of a feedback as well as retrieval of a configuration. An error upon sending a feedback can occur if the feedback repository is down or if the POST request failed, e.g., due to a wrong response code or if there is no internet connection. The user will then be prompted an appropriate error message.<br>
+Regarding the retrieval of a configuration, there is a difference between a PUSH and PULL feedback. In the case the user triggers a PUSH feedback and an error occurs, e.g., if the feedback orchestrator is down or an invalid configuration is retrieved, the user will then be prompted an appropriate error message and redirected back to the host application.
+If an error occurs during retrieving a PULL configuration, nothing happens because an error message prompted to the user would be confusing and very misleading.
+
 ### Resources
 The following resources, such as colorPrimary or colorAccent, can be overridden so the feedback application has the same look and feel as the host application.
 
