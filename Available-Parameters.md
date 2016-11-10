@@ -115,7 +115,7 @@ as shown below (where maxLength = 200).
 | hint             | * | N | String        | - | Hint of the text input field |
 | label            | * | N | String        | - | Label of the text input field |
 | labelColor       | _(W)_ | N | String        | #000000 | Color of the label |
-| labelColor       | _(W)_ | N | Integer [1,n]   | 15 | Font size of the label |
+| labelFontSize       | _(W)_ | N | Integer [1,n]   | 15 | Font size of the label |
 | labelPositioning | _(W)_ | N | 'left', 'right' | left | Position of the label |
 | mandatory        | * | N | 0 or 1        | 0 | If it is mandatory to fill in some text |
 | mandatoryReminder| * | N | String        | 'Default mandatory reminder text!' _(A)_<br>? _(W)_ | Reminder shown to the user if no text is filled in and it is mandatory |
