@@ -34,6 +34,9 @@ as shown below (where maxLength = 200).
 | closeDialogOnSuccess | _(W)_ | N | 0 or 1 | 0 | Whether to close the dialog on successful feedback submission and show a separate success message |
 | discardAsButton | _(W)_ | N | 0 or 1 | 0 | Whether to display the discard action as a button or link |
 | feedbackFormTitle | _(W)_ | N | String | '' | Title displayed above the form inside the dialog |
+| labelFontColor    | _(W)_ | N | hex value | - | General label font color |
+| labelFontSize    | _(W)_ | N | integer | - | General label font size |
+| labelFontType    | _(W)_ | N | 'italic', 'bold', 'normal' | 'normal'  | General label font type |
 | mandatoryLabelStyle | _(W)_ | N | String | 'italic', 'bold', 'normal' | 'normal' | Label style for mandatory mechanisms |
 | mandatorySign | _(W)_ | N | String e.g. '', '*' | '' | Sign to denote mandatory fields/inputs | 
 | labelPositioning | _(W)_ | N | 'left', 'top' | 'left' | Position of the mechanism's label/title |
