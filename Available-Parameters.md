@@ -36,7 +36,7 @@ as shown below (where maxLength = 200).
 | feedbackFormTitle | _(W)_ | N | String | '' | Title displayed above the form inside the dialog |
 | labelFontColor    | _(W)_ | N | hex value | - | General label font color |
 | labelFontSize    | _(W)_ | N | integer | - | General label font size |
-| labelFontType    | _(W)_ | N | 'italic', 'bold', 'normal' | 'normal'  | General label font type |
+| labelFontWeight    | _(W)_ | N | 'bold', 'normal' or 100, 200, etc. | 'normal'  | General label font weight |
 | mandatoryLabelStyle | _(W)_ | N | String | 'italic', 'bold', 'normal' | 'normal' | Label style for mandatory mechanisms |
 | mandatorySign | _(W)_ | N | String e.g. '', '*' | '' | Sign to denote mandatory fields/inputs | 
 | labelPositioning | _(W)_ | N | 'left', 'top' | 'left' | Position of the mechanism's label/title |
