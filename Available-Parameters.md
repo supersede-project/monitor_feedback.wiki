@@ -51,7 +51,9 @@ as shown below (where maxLength = 200).
 | actionName | _(W)_ | N | 'click', 'change', etc. | - | Subparameter of userAction that describes the event on which the pull should get triggered |
 | actionElement | _(W)_ | N | '#element', '.element', etc. | - | Subparameter of userAction that sets the element selector for the action |
 | actionOnlyOncePerPageLoad | _(W)_ | N | 0 or 1 | 1 | Subparameter of userAction that sets whether the action is maximally triggered once after page load |
+| doNotDisturbTimeDuration | _(W)_ | N |  |  | Seconds in which the user does not get shown a pull dialog again after one appeared. Stored in a cookie. |
 | likelihood            | * | N | Float [0,1]        | -1.0 _(A)_<br>? _(W)_ | Likelihood of a pull configuration to be chosen when a pull configuration is triggered randomly (triggerRandomPullFeedback)  |
+| pullDelay | _(W)_ | N |  |  | Seconds after page visits to wait with showing the dialog |
 | showIntermediateDialog            | * | N | 0 or 1        | 1 _(A)_<br>? _(W)_ | Show the user a pop up dialog if a pull feedback is triggered  |
 | userAction | _(W)_ | N |  |  | Allows to define actions after which the pull feedback mechanisms should get shown |
 
