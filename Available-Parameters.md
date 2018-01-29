@@ -64,6 +64,7 @@ as shown below (where maxLength = 200).
 | Name        | Cmp| Req. | Values | Default | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 | title            | _(W)_ | Y | String        | - | Title of the attachment mechanism |
+| maximumTotalFileSize            | _(W)_ | N | Number (Bytes)       | - | Maximum total file size for the attachments (summed up) in bytes.  |
 
 ### Audio Mechanism
 | Name        | Cmp| Req. | Values | Default | Description |
@@ -97,6 +98,7 @@ as shown below (where maxLength = 200).
 | filledRectMouseover | _(W)_ | N | String | - | Mouseover for the filled rectangle annotation |
 | freehandMouseover | _(W)_ | N | String | - | Mouseover for the freehand drawing |
 | manipulationOnObject | _(W)_ | N | 0 or 1 | 1 | Whether objects dragged on the screenshot can directly get modified on the screenshot itself with regard to color change and deletion |
+| maxResolution | _(W)_ | N | String. Format <dim1>x<dim2>, e.g. 100x200 | 0 | Max resolution string |
 | maxTextAnnotation | _(A)_ | N _(A)_ | Integer [0,n] | 0 | Maximal number of text annotations |
 | title             | * | N | String        | - | Title of the screenshot mechanism |
 | rectMouseover | _(W)_ | N | String | - | Mouseover for the rectangle annotation |
