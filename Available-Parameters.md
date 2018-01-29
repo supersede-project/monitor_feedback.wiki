@@ -69,6 +69,7 @@ as shown below (where maxLength = 200).
 ### Audio Mechanism
 | Name        | Cmp| Req. | Values | Default | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
+| bitRate            | _(A)_ | N | Float [1,n]   | 10 | Audio bit rate |
 | maxTime            | _(A)_ | N | Integer [1,n]   | 10 | Maximal possible recording time  |
 | title            | * | Y | String        | - | Title of the audio mechanism |
 
@@ -94,6 +95,7 @@ as shown below (where maxLength = 200).
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 | annotationExplanation | _(W)_ | N | String | - | Explanation for the annotations |
 | arrowMouseover | _(W)_ | N | String | - | Mouseover for the arrow annotation |
+| bitdepth | _(W)_ | N | Integer, e.g. 8 | - | Bit depth for screenshot |
 | circleMouseover | _(W)_ | N | String | - | Mouseover for the circle annotation |
 | filledRectMouseover | _(W)_ | N | String | - | Mouseover for the filled rectangle annotation |
 | freehandMouseover | _(W)_ | N | String | - | Mouseover for the freehand drawing |
