@@ -64,7 +64,7 @@ as shown below (where maxLength = 200).
 | Name        | Cmp| Req. | Values | Default | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
 | title            | _(W)_ | Y | String        | - | Title of the attachment mechanism |
-| maximumTotalFileSize            | _(W)_ | N | Number (Bytes)       | - | Maximum total file size for the attachments (summed up) in bytes.  |
+| maximumTotalFileSize            | _(W)_ | N | Number (Bytes)       | 0 (= no restriction) | Maximum total file size for the attachments (summed up) in bytes.  |
 
 ### Audio Mechanism
 | Name        | Cmp| Req. | Values | Default | Description |
