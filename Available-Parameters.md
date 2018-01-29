@@ -69,8 +69,8 @@ as shown below (where maxLength = 200).
 ### Audio Mechanism
 | Name        | Cmp| Req. | Values | Default | Description |
 | :---------------- |:----------|:-----|:----------|:----------|:----------|
-| bitRate            | _(A)_ | N | Float [1,n]   | 10 | Audio bit rate |
-| maxTime            | _(A)_ | N | Integer [1,n]   | 10 | Maximal possible recording time  |
+| bitRate            | _(W)_ | N | Float [1,n]   | 10 | Audio bit rate |
+| maxTime            | * | N | Integer [1,n]   | 10 | Maximal possible recording time  |
 | title            | * | Y | String        | - | Title of the audio mechanism |
 
 ### Category Mechanism
