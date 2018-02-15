@@ -53,6 +53,7 @@ as shown below (where maxLength = 200).
 | actionOnlyOncePerPageLoad | _(W)_ | N | 0 or 1 | 1 | Subparameter of userAction that sets whether the action is maximally triggered once after page load |
 | doNotDisturbTimeDuration | _(W)_ | N |  |  | Seconds in which the user does not get shown a pull dialog again after one appeared. Stored in a cookie. |
 | likelihood            | * | N | Float [0,1]        | -1.0 _(A)_<br>? _(W)_ | Likelihood of a pull configuration to be chosen when a pull configuration is triggered randomly (triggerRandomPullFeedback)  |
+| onlyDisplayedOnce | _(W)_ | N |  |  | Once the pull dialog is shown to the user, a cookie is set that prevents displaying the same dialog again. The cookie stores the pull configuration ID to decide whether the dialog belonging to the pull configuration was already shown. |
 | pullDelay | _(W)_ | N |  |  | Seconds after page visits to wait with showing the dialog |
 | showIntermediateDialog            | * | N | 0 or 1        | 1 _(A)_<br>? _(W)_ | Show the user a pop up dialog if a pull feedback is triggered  |
 | userAction | _(W)_ | N |  |  | Allows to define actions after which the pull feedback mechanisms should get shown |
